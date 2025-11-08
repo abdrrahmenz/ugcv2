@@ -1,0 +1,5 @@
+{
+  "name": "Copy of  UGC V2 Studio",
+  "description": "A text-to-image application that uses AI to generate images from user prompts. Users can specify the number of images and the aspect ratio for the generated content.",
+  "requestFramePermissions": []
+}
